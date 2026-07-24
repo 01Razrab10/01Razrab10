@@ -1,16 +1,13 @@
-## Hi there 👋
+## Привет, я Junior Java Developer! 👋
 
-<!--
-**01Razrab10/01Razrab10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я начинающий бэкенд-разработчик. Самостоятельно изучаю Java и экосистему Spring. 
+Фокусируюсь на создании безопасных, масштабируемых и чистых серверных приложений.
 
-Here are some ideas to get you started:
+### 🛠 Технологический стек:
+- **Языки:** Java 25 (Core, ООП, Stream API)
+- **Инструменты & БД:** SQLite, PostgreSQL, JDBC, Maven, JUnit 5, Git
+- **В процессе изучения:** Spring Boot, Spring Data JPA, Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### 📁 Мои главные проекты:
+- [PasswordManager](https://github.com/01Razrab10/PasswordManager) — Десктопное приложение для управления паролями с шифрованием AES-256 и базой SQLite.
